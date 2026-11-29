@@ -12,7 +12,7 @@
 | Change code | 03, 04, 11 |
 | Diagnose a failure | 05, 06, 15 |
 | Change data or API | 07, 08, 09 |
-| Release or deploy | 10, 14, `../git-guidelines.md` |
+| Release or deploy | 10, 14, `../../Deployment/git-guidelines.md` |
 | Upgrade dependencies | 13 |
 | Performance work | 12 |
 | Learn the principles | 16 |

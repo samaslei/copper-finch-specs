@@ -2,7 +2,7 @@
 
 **Purpose:** Record verified coding, error-handling, logging, tooling, and commit conventions.
 
-**Confidence note:** verified against the initial repository contents and `git-guidelines.md` on 2026-11-12. The code wins (see 16).
+**Confidence note:** verified against the initial repository contents and `Deployment/git-guidelines.md` on 2026-11-12. The code wins (see 16).
 
 ## Current rules
 
