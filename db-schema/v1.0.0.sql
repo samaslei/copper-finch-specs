@@ -225,8 +225,7 @@ CREATE TABLE IF NOT EXISTS public.work_items (
     description text,
     due_date date,
     due_at timestamptz,
-    status text NOT NULL DEFAULT 'pending'
-        CHECK (status IN ('pending', 'completed', 'cancelled', 'scheduled')),
+    status text NOT NULL DEFAULT 'pending',
     completed_at timestamptz,
     created_by uuid,
     created_at timestamptz NOT NULL DEFAULT now(),
