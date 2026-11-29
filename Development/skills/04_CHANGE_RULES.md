@@ -7,7 +7,7 @@
 ## Inventory
 
 1. No constants, enums, registries, column lists, error codes, mirrored types, routes, or generated artifacts are present.
-2. The ecosystem has four names and release prefixes (`WCN`, `BCN`, `ACN`, `SCN`) defined in `copper-finch-specs/git-guidelines.md`; update the release guidance and this inventory together if they change.
+2. The ecosystem has four names and release prefixes (`WCN`, `BCN`, `ACN`, `SCN`) defined in `copper-finch-specs/Deployment/git-guidelines.md`; update the release guidance and this inventory together if they change.
 
 ## Safe change procedure
 

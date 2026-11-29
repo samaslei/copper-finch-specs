@@ -2,7 +2,7 @@
 
 **Purpose:** Explain release order, deployables, candidate tags, and production approval.
 
-**Confidence note:** release policy verified in `../git-guidelines.md` on 2026-11-12; deploy commands and infrastructure are absent. The code wins (see 16).
+**Confidence note:** release policy verified in `../../Deployment/git-guidelines.md` on 2026-11-12; deploy commands and infrastructure are absent. The code wins (see 16).
 
 ## Release policy
 

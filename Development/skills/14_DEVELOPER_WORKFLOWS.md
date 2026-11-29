@@ -21,7 +21,7 @@
 
 ## Release
 
-Promote reviewed code through `main`, `beta`, and `release`; publish the bundle; use `a`, `b`, and `rc` candidate labels; obtain separate production approval; deploy the exact approved candidate. Follow `../git-guidelines.md` for weekly tags.
+Promote reviewed code through `main`, `beta`, and `release`; publish the bundle; use `a`, `b`, and `rc` candidate labels; obtain separate production approval; deploy the exact approved candidate. Follow `../../Deployment/git-guidelines.md` for weekly tags.
 
 Add what surprised you to `INBOX.md`.
 

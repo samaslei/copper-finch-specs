@@ -15,7 +15,7 @@ Copper Finch is planned as three product components: `copper-finch-api` mediates
 | API | `README.md` | Intended server boundary; no routes or code |
 | Web | `README.md` | Intended browser client; no source or build |
 | Android | `README.md` | Intended mobile client; no source or build |
-| Specs | `README.md`, `git-guidelines.md` | Documentation and release policy |
+| Specs | `README.md`, `Deployment/git-guidelines.md` | Documentation and release policy |
 
 The only stated flow is client → API → Supabase database API. Auth, contracts, persistence, and error handling are unverified.
 

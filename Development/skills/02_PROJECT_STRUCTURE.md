@@ -6,7 +6,7 @@
 
 ## Current tree
 
-At the ecosystem root: `AGENTS.md`, `handoff.md`, and four sibling repositories. Each repository currently contains `README.md`, its own `.git`, and (in the working tree) an untracked `AGENTS.md`; the specs repository also contains `git-guidelines.md` and this `skills/` directory.
+At the ecosystem root: `AGENTS.md`, `handoff.md`, and four sibling repositories. Each repository currently contains `README.md`, its own `.git`, and (in the working tree) an untracked `AGENTS.md`; the specs repository organizes its documentation into `Analysis/`, `Deployment/`, `Development/skills/`, `Design/`, `Maintenance/`, `Planning/`, and `Testing/`.
 
 ## Placement rules
 
