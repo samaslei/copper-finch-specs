@@ -10,7 +10,7 @@
 2. The ecosystem has four names and release prefixes (`WCN`, `BCN`, `ACN`, `SCN`) defined in `copper-finch-specs/Deployment/git-guidelines.md`; update the release guidance and this inventory together if they change.
 3. **Compliance disclosures lockstep set:** `copper-finch-web` compliance metadata and policies (`app/data/compliance.ts`, `/privacy`, `/terms`, `/cookies`, `/data-deletion`, and `app/utils/cookieConsent.ts`) must stay lockstep with:
    - Browser storage keys (`localStorage`, `sessionStorage`, `IndexedDB`, cookies) used by `copper-finch-web`.
-   - Server-recorded tables, columns, and deletion triggers in `copper-finch-specs/Design/db-schema/` and `copper-finch-api/logic/resources.py`.
+   - Server-recorded tables, columns, and deletion triggers in `copper-finch-specs/Design/db-schema/` and `copper-finch-api/logic/registry.py`.
    - Third-party processors, hosting providers, and external network dependencies across `copper-finch-web` and `copper-finch-api`.
    - Whenever any of the above change, update the compliance inventory, increment the policy/consent version if storage categories change, update the effective date, and re-run `copper-finch-web` Vitest compliance checks before release.
 
