@@ -45,7 +45,7 @@ Messages are safe to show to a student and never contain exception details.
 | --- | --- | --- |
 | `Authorization: Bearer <token>` | client → API | Identifies the student. Currently development stub tokens (`AUTH_STUB_TOKENS`). |
 | `X-Copper-Finch-Web-Proxy-Key` | web proxy → API | Required on every route except `/api/health`. Added by the web proxy only. |
-| `X-Copper-Finch-Api-Proxy-Key` | API → web proxy | On every response; the proxy checks it and strips it before the browser. |
+| `X-Copper-Finch-Api-Proxy-Key` | API → web proxy | On every response to a request that carried the correct web key (errors included); never on responses to direct callers or on 403 refusals. The proxy checks it and strips it before the browser. |
 
 ### Identity and attribution
 
