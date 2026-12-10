@@ -99,6 +99,7 @@ Source of truth: `copper-finch-api/logic/registry.py`. Every generated route app
 | POST | `/api/subject_grades/<grade_uuid>/resolve-inc` | token | Resolve an INC to its actual grade, once |
 | POST | `/api/work_items/<work_uuid>/complete` | token | Complete a task, deadline, exam, or quiz |
 | POST | `/api/feedback` | open (guest or token) | Send feedback or a bug report |
+| POST | `/api/account/delete` | token (own account) | Delete the account and every record it owns |
 
 ### GET `/api/<table>`
 
@@ -212,6 +213,15 @@ Clears the student's current term, then marks this one current (one current term
 Tasks and deadlines complete anytime. Exams and quizzes only once `due_at` (or, date-only,
 `due_date` in UTC) has passed; otherwise `409 EVENT_NOT_DUE`. Completing twice returns success;
 cancelled items return `409 INVALID_STATE`.
+
+### POST `/api/account/delete`
+
+Body `{ "confirm": true }`; anything else is `400 VALIDATION_ERROR`. Deletes the student's Supabase
+Auth user. The schema's `on_auth_user_deleted` trigger and the `student_profiles` cascade remove
+every row the student owns (terms, subjects, grades, plans, work items, focus sessions, feedback) in
+the same transaction. `404 NOT_FOUND` when the account is not a real Supabase user (development
+stub tokens); `503` when Supabase cannot be reached, with nothing deleted. Clients must also clear
+their local copy and sign out. Business logic system requirement 5.
 
 ### POST `/api/feedback`
 
