@@ -26,8 +26,8 @@ Messages are safe to show to a student and never contain exception details.
 | `SUCCESS` | 200 | The request succeeded. |
 | `PARTIAL_SUCCESS` | 200 | A sync push saved some rows and skipped others; see `data.results`. |
 | `VALIDATION_ERROR` | 400 / 422 | Bad input (400), or Postgres rejected a row through a check, unique, or type rule (422). |
-| `UNAUTHORIZED` | 401 | A valid bearer token is required. |
-| `FORBIDDEN` | 403 | Missing web proxy key, admin-only route, or a table that cannot be written. Not a sign-in failure. |
+| `UNAUTHORIZED` | 401 | A valid bearer token is required, or the Supabase access token has expired (refresh and retry). |
+| `FORBIDDEN` | 403 | Missing web proxy key without a valid Supabase access token, admin-only route, or a table that cannot be written. Not a sign-in failure. |
 | `NOT_FOUND` | 404 | Unknown route or table, or a record the account cannot see. |
 | `METHOD_NOT_ALLOWED` | 405 | Route exists, method does not. |
 | `PAYLOAD_TOO_LARGE` | 413 | Body over 1 MB. |
@@ -43,8 +43,8 @@ Messages are safe to show to a student and never contain exception details.
 
 | Header | Direction | Purpose |
 | --- | --- | --- |
-| `Authorization: Bearer <token>` | client → API | Identifies the student. Currently development stub tokens (`AUTH_STUB_TOKENS`). |
-| `X-Copper-Finch-Web-Proxy-Key` | web proxy → API | Required on every route except `/api/health`. Added by the web proxy only. |
+| `Authorization: Bearer <token>` | client → API | Identifies the student: a Supabase Auth access token (email one-time code), verified against the project JWKS (ES256/RS256, issuer `SUPABASE_URL/auth/v1`, audience `authenticated`); `sub` is the student UUID. Development stub tokens (`AUTH_STUB_TOKENS`) work only through the web proxy. |
+| `X-Copper-Finch-Web-Proxy-Key` | web proxy → API | Required on every route except `/api/health`, unless the request carries a valid Supabase access token (the Android app). Added by the web proxy only. |
 | `X-Copper-Finch-Api-Proxy-Key` | API → web proxy | On every response to a request that carried the correct web key (errors included); never on responses to direct callers or on 403 refusals. The proxy checks it and strips it before the browser. |
 
 ### Identity and attribution
@@ -240,9 +240,9 @@ Recorded instead of guessed. Each needs a decision in `Analysis/business-logic-*
    `development/migration/`, and `design/` (access rules, API, database). The repository uses
    `Analysis/business-logic-v1.1.md` and `Design/db-schema/`, and duplicates the schema in a root
    `db-schema/` folder. There is no access-rules document; section 2 here fills that role.
-2. **Authentication is unspecified.** The API still uses development stub tokens. Real sign-in
-   (e.g. Supabase Auth JWT verification) must be specified before release. Admins are a
-   `AUTH_ADMIN_UUIDS` list because the business logic names an admin role but no mechanism.
+2. **Resolved:** students sign in with Supabase Auth email one-time codes, and the API verifies the
+   access token (copper-finch-api#13). Admins are still an `AUTH_ADMIN_UUIDS` list because the
+   business logic names an admin role but no mechanism.
 3. **`student_profiles.student_uuid` references `auth.users`.** Profiles for stub accounts that
    are not real Supabase users cannot be inserted (foreign key), unlike every other table.
 4. **Grade rounding and GWA rules are not written down.** Business rule 5 asks for documented
