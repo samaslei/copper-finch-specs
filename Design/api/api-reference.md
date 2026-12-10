@@ -175,6 +175,11 @@ Returns the term, every live subject with its standing, the term GWA, and the ca
 
 - Subject grade = `midterm × midterm_weight + final_term × final_weight`, weights from the grade
   row when both are set, otherwise from the grading setup (0.40 / 0.60).
+- A subject counts once both its midterm and final grades exist, whatever its `grade_status`
+  (except `inc` and `drp`).
+- A resolved INC fills only the period that was incomplete; the subject grade is then weighted as
+  usual. Midterm 2.00 with the final INC resolved to 2.25 gives 2.00 × 0.4 + 2.25 × 0.6 = 2.15.
+  When neither period had a grade, the resolved grade fills both.
 - `reason` per subject: `completed` and `inc_resolved` are included in GWA; `in_progress`,
   `inc_pending`, `dropped`, `missing_grades`, and `no_grade` are excluded.
 - GWA = Σ(rounded subject grade × units) ÷ Σ units over included subjects, rounded half-up to two
@@ -246,8 +251,8 @@ Recorded instead of guessed. Each needs a decision in `Analysis/business-logic-*
    (e.g. 1.70 → 1.75) is undefined.
 5. **"Grade-to-point rules" are undefined.** Rule 3 mentions them; on the 1.00–5.00 scale the API
    treats the grade itself as the point value.
-6. **`in_progress` with both grades entered** is excluded from GWA (status not final). The
-   business logic says "when calculable" without defining when a subject counts.
+6. **Resolved:** a subject counts once both grades exist, and a resolved INC fills only the
+   missing period (Android baseline D5, D6; copper-finch-api#10).
 7. **INC lapse and term-archive locking are undefined** (business rule 6). The API does not lapse
    INC to 5.00 and does not lock archived terms.
 8. **Date-only exams compare in UTC** because the schema's check constraint does. Rule 7 says
