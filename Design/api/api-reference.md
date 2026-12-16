@@ -69,6 +69,7 @@ Source of truth: `copper-finch-api/logic/registry.py`. Every generated route app
 | `subject_grades` | `grade_uuid` | owner | owner | `subject_uuid` → subjects |
 | `target_grade_plans` | `plan_uuid` | owner | owner | `subject_uuid` → subjects |
 | `work_items` | `work_uuid` | owner | owner | `subject_uuid` → subjects (optional) |
+| `class_times` | `class_uuid` | owner | owner | `subject_uuid` → subjects |
 | `focus_sessions` | `session_uuid` | owner | owner | `subject_uuid` → subjects (optional) |
 | `focus_session_intervals` | `interval_uuid` | owner | owner | `session_uuid` → focus_sessions |
 | `feedback_reports` | `report_uuid` | none (admin sync only) | insert via `POST /api/feedback` | — |
@@ -158,6 +159,34 @@ Per-row rules, in order:
 
 A row that breaks a database check (e.g. a completed exam before its time) fails the whole
 batch with `422 VALIDATION_ERROR`; see gap 9.
+
+#### Table rules checked before writing
+
+The API checks these rules on the row as it would be stored (a partial row merged with the stored
+copy) and reports a row that breaks one as **invalid**, with a message, instead of failing the
+batch. The database has the same rules as check constraints (`Design/db-schema/v1.0.3.sql`).
+
+`work_items` (both columns optional, `null` clears them):
+
+| Column | Rule |
+| --- | --- |
+| `end_date` | ISO date (`"2026-12-18"`). Only for `task` and `deadline`. Must be after the due day: after `due_date`, and for a timed item after the earliest day `due_at` falls on anywhere (UTC−12); see gap 14. |
+| `length_minutes` | Integer 1–1440. Only for a `task` with `due_at`. That it stays inside its local day is checked by the app. |
+
+`class_times` (a weekly class meeting; times are local wall-clock minutes since midnight):
+
+| Column | Rule |
+| --- | --- |
+| `class_uuid` | Key, client-minted UUID. |
+| `subject_uuid` | Required parent (orphan rule applies). |
+| `days` | Required JSON array of ISO weekdays, 1 = Monday to 7 = Sunday, e.g. `[1, 3]`. At least one, no repeats. |
+| `start_minute` | Required integer 0–1439. |
+| `length_minutes` | Required integer 15–1440, and `start_minute + length_minutes` ≤ 1440 (a class stays inside its day). |
+| `room` | Text up to 80 characters, or `null`. |
+| `remind_minutes` | Integer 0–120 minutes before the start, or `null` for no reminder. |
+
+Archiving a subject does not archive its class times on the server; clients hide them, or archive
+and push them themselves. Deleting the account removes them with the rest of the student's data.
 
 ### GET `/api/sync/counts`
 
@@ -282,3 +311,7 @@ Recorded instead of guessed. Each needs a decision in `Analysis/business-logic-*
 13. **Data API grants.** New Supabase projects do not grant table privileges automatically;
     `v1.0.1.sql` grants only `service_role`. If clients are ever meant to read Supabase directly
     (the RLS policies suggest so), `anon`/`authenticated` grants must be decided.
+14. **A timed to-do's day depends on the device's time zone.** `work_items.end_date` must be after
+    the due day, but the server can't know the zone a timed item was planned in, so it only
+    rejects an `end_date` on or before the earliest day `due_at` falls on anywhere (UTC−12). The
+    app checks the exact local day, and that a `length_minutes` to-do stays inside it.
