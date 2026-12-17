@@ -361,3 +361,46 @@ Store forward migrations as separate, forward-only scripts and never edit an app
 Each migration must be idempotent and additive where compatible with deployed clients. Apply a
 forward migration before deploying code that depends on it, and keep the snapshot as a periodic
 readable export of the resulting Supabase schema.
+
+## 11. Class schedule and timed to-dos (v1.0.3)
+
+`Design/db-schema/v1.0.3.sql` adds the weekly class schedule (`class_times`) and two columns that
+let a to-do span days or take a set time (`work_items.end_date`, `work_items.length_minutes`).
+
+### `class_times` is its own table
+
+A class repeats every week and has no date, no status, and nothing to complete, so it does not fit
+`work_items` (dated, completable). It follows every rule above: server-only `id` (§2), a
+client-minted `class_uuid` as its identity, `subject_uuid` without `REFERENCES` (§3), `student_uuid`
+and `created_by` stamped by the server (§4), soft delete (§5), last-write-wins on `updated_at`
+(§6), and the same row-level security policy and account-deletion cleanup as the other student
+tables.
+
+| Choice | Why | Cost |
+|---|---|---|
+| **One row per meeting pattern, weekdays in `days smallint[]`** (ISO 1 = Monday to 7 = Sunday) | A class that meets Monday and Wednesday at 9:00 is edited as one thing. One row syncs atomically, so a client never holds half an edit. A link table (one row per day) would sync each day separately; seven boolean columns would be wider and harder to validate. | Postgres can't index "meets on Tuesday" cheaply, which nothing needs: a student has a few dozen rows. A different time on one day needs a second row. |
+| **`start_minute` and `length_minutes` as minutes since local midnight** | A class is a wall-clock time ("9:00 every Monday") in the student's own zone, not an instant. Integers are exact, compare simply, and are the same on SQLite and Postgres. Length instead of an end time keeps "ends after it starts" a single check. | The server can't turn them into instants; the client does, with its zone. |
+| **A class stays inside its day** (`start_minute + length_minutes <= 1440`), 15 to 1440 minutes | Keeps the week grid simple: no class crosses midnight. 15 minutes is the shortest slot the grid shows. | A class past midnight must be split into two rows. |
+| **`remind_minutes` null means no reminder** (0 to 120) | One nullable column instead of a flag plus a value; 0 means "at the start". | None. |
+| **`days` rule in an `IMMUTABLE` function** (`class_days_valid`) | A `CHECK` can't hold the subquery that detects repeated days. | One small function to keep with the table. |
+
+**Deleting a subject leaves its class times as they are.** Subjects are soft-deleted, nothing is
+cascaded on the server (work items and grades aren't either), and a server-side cascade would have
+to write rows the client did not change. Clients hide class times whose subject is archived, and a
+client that wants them gone archives them itself and pushes them like any other delete. Restoring
+a subject then brings its schedule back.
+
+### `work_items.end_date` and `work_items.length_minutes`
+
+Both are nullable columns on the existing table, so older clients keep working: they don't send
+them, and a partial push leaves them as stored (§9).
+
+- **`end_date`**: only for `task` and `deadline`, and only after the item's due day. A date-only
+  item compares with `due_date`. A timed item's day depends on the student's time zone, which a
+  check constraint can't read, so the server compares with the earliest day `due_at` falls on
+  anywhere (UTC−12). That never rejects a valid row; the app enforces the exact local-day rule.
+- **`length_minutes`**: only for a `task` with `due_at`, 1 to 1440 minutes. That the to-do stays
+  inside its local day is again a client rule, for the same reason.
+
+The API checks the same rules before writing, so a bad row is reported as `invalid` on its own
+instead of failing the whole push batch through a database error.
