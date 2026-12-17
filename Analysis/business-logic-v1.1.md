@@ -40,7 +40,7 @@ A student can set up a term, enter supported grades, understand current standing
 MVP is complete when a student can:
 
 1. Create and manage terms and subjects, including subject units and the supported grading setup.
-2. Record or revise grades and see subject standing, term GWA, and cumulative GWA when calculable.
+2. Enter and save midterm and final-term grades for each subject, revise either grade, and see subject standing, term GWA, and cumulative GWA when calculable.
 3. See a required final-term grade to pass or reach a chosen supported target, or a clear “not reachable” result, when inputs are sufficient.
 4. Add, edit, complete, and delete deadlines/tasks, exams, and quizzes; distinguish actionable work from date-based events.
 5. Use a Pomodoro timer with configurable work and break intervals or a stopwatch for open-ended study time. Start, pause, resume, and end sessions, and tag them to a subject. Keep timer values accurate when returning to the app.
@@ -67,7 +67,7 @@ Create a term, set dates, choose the supported grading setup, and add subjects a
 
 ### 2. Understand and plan grades
 
-Enter midterm and final-term grades and their weights as defined by the selected setup. The app shows the calculation basis and rounded result. The target calculator shows the final-term grade required to pass or meet a selected target, or indicates when the target is unreachable. Missing inputs produce a clear request for the missing information rather than an invented assumption.
+Enter and save a midterm and final-term grade for each subject, and revise either entry as needed. Apply their weights as defined by the selected setup. The app shows the calculation basis and rounded result. The target calculator shows the final-term grade required to pass or meet a selected target, or indicates when the target is unreachable. Missing inputs produce a clear request for the missing information rather than an invented assumption.
 
 For the initial Philippine university setup, the app supports grades from 1.00 through 3.00 and 5.00, subject units, weighted midterm/final results, and documented GWA rules. INC remains pending and DRP is excluded from GWA. An INC may be resolved to its actual grade. Any INC lapse or term archival behavior must be defined before release; the app does not silently convert an INC or alter historical results.
 
