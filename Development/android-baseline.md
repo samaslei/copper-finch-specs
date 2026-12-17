@@ -21,7 +21,7 @@ Sources: `Analysis/business-logic-v1.1.md`, `Design/api/api-reference.md`,
 | ID | Requirement (business logic v1.1) | Server behavior today | Android today |
 | --- | --- | --- | --- |
 | R1 | Terms and subjects with units and grading setup | `terms`, `subjects`; setup `PH_STANDARD_1_5` (40/60, pass 3.00, grades 1.00–3.00 + 5.00) | Sample terms/subjects in memory; no create/edit yet |
-| R2 | Record grades; subject standing, term and cumulative GWA | `GET /api/terms/<uuid>/summary`, `GET /api/gwa` | `GradingEngine` + Home/Subjects/detail screens; edit midterm/final/weights |
+| R2 | Enter, save, and revise midterm/final grades; subject standing, term and cumulative GWA | `GET /api/terms/<uuid>/summary`, `GET /api/gwa` | `GradingEngine` + Home/Subjects/detail screens; saved midterm/final grades and weights can be edited |
 | R3 | Needed final grade or "not reachable" | `GET /api/subjects/<uuid>/target` | Planner on Subject detail (exact needed grade) |
 | R4 | Tasks/deadlines complete; exams/quizzes are events | `work_items`, `POST …/complete` (`EVENT_NOT_DUE`) | Placeholder tab |
 | R5 | Pomodoro and stopwatch, subject tag, accurate on return | `focus_sessions`, `focus_session_intervals` | Placeholder tab |
