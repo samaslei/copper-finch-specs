@@ -522,33 +522,52 @@ Follow these rules whenever you create release tags for a repository:
 
 | Tag | ISO week | Release date | Commit |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| `ACN.01.0.003b` | 2026-W50 | 2026-12-11 | `94009d0` |
+| `ACN.01.0.003b2` | 2026-W50 | 2026-12-11 | `eaeb904` |
+| `ACN.01.0.004` | 2026-W51 | 2026-12-17 | `e3099ff` |
+| `ACN.01.0.005` | 2026-W51 | 2026-12-17 | `51cba3c` |
+| `ACN.01.0.006` | 2026-W51 | 2026-12-17 | `baf5f6e` |
+| `ACN.01.0.007` | 2026-W51 | 2026-12-19 | `f4fdbf0` |
+| `ACN.01.0.008` | 2026-W51 | 2026-12-19 | `18d7c2b` |
 
-Next release: **`ACN.01.0.001`**.
+Builds `005` to `008` are patch releases cut in the same week as `004`, so
+the Android build numbers run ahead of the weekly count.
+
+Next release: **`ACN.01.0.009`**.
 
 #### code-name-web — web front-end (WCN)
 
 | Tag | ISO week | Release date | Commit |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| `WCN.01.0.001` | 2026-W46 | 2026-11-13 | `a371e66` |
+| `WCN.01.0.002` | 2026-W49 | 2026-12-04 | `aa0f590` |
+| `WCN.01.0.003` | 2026-W51 | 2026-12-18 | `804eac0` |
 
-Next release: **`WCN.01.0.001`**.
+Next release: **`WCN.01.0.004`**.
 
 #### code-name-api — back-end api (BCN)
 
 | Tag | ISO week | Release date | Commit |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| `BCN.01.0.001` | 2026-W46 | 2026-11-13 | `67d3b66` |
+| `BCN.01.0.002` | 2026-W49 | 2026-12-04 | `0901c17` |
+| `BCN.01.0.003` | 2026-W50 | 2026-12-11 | `e4a807f` |
+| `BCN.01.0.004` | 2026-W51 | 2026-12-18 | `9b3da61` |
 
-Next release: **`BCN.01.0.001`**.
+Next release: **`BCN.01.0.005`**.
 
 #### code-name-specs — specifications (SCN)
 
 | Tag | ISO week | Release date | Commit |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| `SCN.01.0.001` | 2026-W46 | 2026-11-15 | `41eeee5` |
+| `SCN.01.0.002` | 2026-W47 | 2026-11-20 | `65f6acd` |
+| `SCN.01.0.003` | 2026-W48 | 2026-11-29 | `0cc44ea` |
+| `SCN.01.0.004` | 2026-W49 | 2026-12-04 | `deab0fa` |
+| `SCN.01.0.005` | 2026-W50 | 2026-12-11 | `7e605c7` |
+| `SCN.01.0.006` | 2026-W51 | 2026-12-19 | Merge of the release notes |
 
-Next release: **`SCN.01.0.001`**.
+Next release: **`SCN.01.0.007`**.
 
 Tags follow the same derivation rules above. Once the first weekly release is
 cut, record it here in the same format.
