@@ -1,0 +1,232 @@
+%PDF-1.4
+%PDFGEN
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Length 5029 >>
+stream
+0.10 0.20 0.32 rg
+BT /F2 8 Tf 52 817 Td (AKADI: STUDENT HUB | GOOGLE FORMS CREATION GUIDE) Tj ET
+0.72 0.78 0.83 RG 0.7 w 52 808 m 543 808 l S
+0.08 0.20 0.34 rg BT /F2 21 Tf 52.0 786.0 Td (Android - Quality-in-Use Evaluation Form) Tj ET
+0.32 0.39 0.46 rg BT /F1 9 Tf 52.0 757.0 Td (Android evaluation form | Print or use as a question-by-question Google Forms build guide) Tj ET
+0.12 0.16 0.20 rg BT /F2 9 Tf 52.0 736.0 Td (Product: Akadi: Student Hub for Android \(`ACN`\)) Tj ET
+0.12 0.16 0.20 rg BT /F2 9 Tf 52.0 723.0 Td (Model: ISO/IEC 25019:2023 Quality-in-Use) Tj ET
+0.12 0.16 0.20 rg BT /F2 9 Tf 52.0 710.0 Td (Build under evaluation: Record the exact Android release tag and commit. Latest) Tj ET
+0.12 0.16 0.20 rg BT /F2 9 Tf 52.0 697.0 Td (documented Android tag as of 2026-12-19: `ACN.01.0.008` \(`18d7c2b`\). Confirm the) Tj ET
+0.12 0.16 0.20 rg BT /F2 9 Tf 52.0 684.0 Td (installed build matches before evaluation.) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 667.0 Td (This version is specialized for actual student use of the Akadi Android app and structured) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 654.0 Td (for direct conversion to Google Forms. Treat each `Q` item as one form question. Use the) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 641.0 Td (stated response type and options. Rate only a task you attempted in the identified build;) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 628.0 Td (select N/A when it was not observed or does not apply.) Tj ET
+0.08 0.29 0.46 rg BT /F2 14 Tf 52.0 605.0 Td (Form Description) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 581.0 Td (Answer based on your actual use of Akadi: Student Hub for Android in the stated task and) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 568.0 Td (context. The app helps students organize academic work and estimate grades; it does not) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 555.0 Td (replace official university results. Responses are confidential and used only for the) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 542.0 Td (approved evaluation. Do not record passwords, payment details, private keys, authentication) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 529.0 Td (tokens, precise personal locations, or unnecessary personal information.) Tj ET
+0.08 0.29 0.46 rg BT /F2 14 Tf 52.0 506.0 Td (Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 482.0 Td (Use this option set for every quality-in-use rating question:) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 465.0 Td (- 5 - Excellent) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 453.0 Td (- 4 - Very Good) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 441.0 Td (- 3 - Good) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 429.0 Td (- 2 - Needs Improvement) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 417.0 Td (- 1 - Fail) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 405.0 Td (- N/A - Not observed or not applicable) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 389.0 Td (Use Multiple choice for rating questions so respondents can select N/A. Make rating) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 376.0 Td (questions required unless the evaluator intentionally permits skipped items.) Tj ET
+0.08 0.29 0.46 rg BT /F2 14 Tf 52.0 353.0 Td (Section 1: Evaluation Record) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 327.0 Td (Q01 - Project or product name) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 314.0 Td (Response type: Short answer; Required: Yes) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 301.0 Td (Suggested value: Akadi: Student Hub for Android) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 282.0 Td (Q02 - Android release tag and commit) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 269.0 Td (Response type: Short answer; Required: Yes) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 250.0 Td (Q03 - Evaluation date) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 237.0 Td (Response type: Date; Required: Yes) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 218.0 Td (Q04 - Task or scenario performed) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 205.0 Td (Response type: Paragraph; Required: Yes) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 192.0 Td (Prompt: Describe the goal attempted, such as setting up a term, entering grades, checking) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 179.0 Td (GWA or a target, adding upcoming work, using a focus session, or reviewing sync.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 160.0 Td (Q05 - Device or operating environment) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 147.0 Td (Response type: Short answer; Required: Yes) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 134.0 Td (Prompt: Record Android version and device model, plus guest/signed-in and online/offline) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 121.0 Td (state as relevant.) Tj ET
+0.08 0.29 0.46 rg BT /F2 14 Tf 52.0 98.0 Td (Section 2: Respondent Profile) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 72.0 Td (Q06 - Respondent name) Tj ET
+0.72 0.78 0.83 RG 0.7 w 52 42 m 543 42 l S
+0.30 0.36 0.42 rg BT /F1 8 Tf 52 28 Td (Akadi Android - Google Forms setup guide) Tj ET
+0.30 0.36 0.42 rg BT /F1 8 Tf 520 28 Td (1 / 4) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 5128 >>
+stream
+0.10 0.20 0.32 rg
+BT /F2 8 Tf 52 817 Td (AKADI: STUDENT HUB | GOOGLE FORMS CREATION GUIDE) Tj ET
+0.72 0.78 0.83 RG 0.7 w 52 808 m 543 808 l S
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 786.0 Td (Response type: Short answer; Required: No) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 767.0 Td (Q07 - Respondent group) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 754.0 Td (Response type: Multiple choice; Required: Yes) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 741.0 Td (Options: Student; QA tester; Developer; Support or operations; Other) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 722.0 Td (Q08 - Prior experience with academic organizer or grade calculator apps) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 709.0 Td (Response type: Multiple choice; Required: Yes) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 696.0 Td (Options: None; Limited; Moderate; Extensive) Tj ET
+0.08 0.29 0.46 rg BT /F2 14 Tf 52.0 673.0 Td (Section 3: Effectiveness) Tj ET
+0.30 0.36 0.42 rg BT /F1 8.7 Tf 52.0 649.0 Td (Description: Users achieve academic planning and organization goals accurately and) Tj ET
+0.30 0.36 0.42 rg BT /F1 8.7 Tf 52.0 636.0 Td (completely.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 617.0 Td (Q09 - Did you achieve the goal you intended in the Android app?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 604.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 591.0 Td (option set.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 572.0 Td (Q10 - Were the subject grade, GWA, target-grade, schedule, or task results accurate) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 559.0 Td (and complete for your inputs and goal?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 546.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 533.0 Td (option set.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 514.0 Td (Q11 - Could you complete the workflow without an error preventing the intended) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 501.0 Td (outcome?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 488.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 475.0 Td (option set.) Tj ET
+0.08 0.29 0.46 rg BT /F2 14 Tf 52.0 452.0 Td (Section 4: Efficiency) Tj ET
+0.30 0.36 0.42 rg BT /F1 8.7 Tf 52.0 428.0 Td (Description: Users complete student workflows with an appropriate amount of time, steps,) Tj ET
+0.30 0.36 0.42 rg BT /F1 8.7 Tf 52.0 415.0 Td (effort, and device resources.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 396.0 Td (Q12 - Could you complete your Android task in a reasonable amount of time?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 383.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 370.0 Td (option set.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 351.0 Td (Q13 - Could you find the required academic record, planner, calendar, or focus) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 338.0 Td (control with minimal unnecessary steps?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 325.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 312.0 Td (option set.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 293.0 Td (Q14 - Did the app avoid excessive battery, storage, memory, or network use during) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 280.0 Td (your task?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 267.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 254.0 Td (option set.) Tj ET
+0.08 0.29 0.46 rg BT /F2 14 Tf 52.0 231.0 Td (Section 5: Satisfaction) Tj ET
+0.30 0.36 0.42 rg BT /F1 8.7 Tf 52.0 207.0 Td (Description: The app fulfills student needs and supports trust, comfort, and acceptance.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 188.0 Td (Q15 - Was the Android app useful for your academic planning or study task?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 175.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 162.0 Td (option set.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 143.0 Td (Q16 - Did you trust the displayed grade estimates, calculation basis, data handling,) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 130.0 Td (and sync behavior you observed?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 117.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 104.0 Td (option set.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 85.0 Td (Q17 - Was the Android interaction and presentation pleasant enough for continued) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 72.0 Td (use?) Tj ET
+0.72 0.78 0.83 RG 0.7 w 52 42 m 543 42 l S
+0.30 0.36 0.42 rg BT /F1 8 Tf 52 28 Td (Akadi Android - Google Forms setup guide) Tj ET
+0.30 0.36 0.42 rg BT /F1 8 Tf 520 28 Td (2 / 4) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 5400 >>
+stream
+0.10 0.20 0.32 rg
+BT /F2 8 Tf 52 817 Td (AKADI: STUDENT HUB | GOOGLE FORMS CREATION GUIDE) Tj ET
+0.72 0.78 0.83 RG 0.7 w 52 808 m 543 808 l S
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 786.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 773.0 Td (option set.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 754.0 Td (Q18 - Did you feel comfortable and confident managing your academic records in the) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 741.0 Td (app?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 728.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 715.0 Td (option set.) Tj ET
+0.08 0.29 0.46 rg BT /F2 14 Tf 52.0 692.0 Td (Section 6: Freedom from Risk) Tj ET
+0.30 0.36 0.42 rg BT /F1 8.7 Tf 52.0 668.0 Td (Description: The app avoids or mitigates unacceptable risks to people, information, assets,) Tj ET
+0.30 0.36 0.42 rg BT /F1 8.7 Tf 52.0 655.0 Td (and student operations.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 636.0 Td (Q19 - Did the app operate without crashes, corrupted entries, lost records, or) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 623.0 Td (harmful side effects?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 610.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 597.0 Td (option set.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 578.0 Td (Q20 - Did the app protect your information and account boundaries during the task,) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 565.0 Td (including any guest/account transition you attempted?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 552.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 539.0 Td (option set.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 520.0 Td (Q21 - Could you use the app safely in your study context, including while tracking a) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 507.0 Td (focus session or reviewing academic information?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 494.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 481.0 Td (option set.) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 462.0 Td (Q22 - Did the app avoid unacceptable operational, privacy, or security risks during) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 449.0 Td (your task?) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 436.0 Td (Response type: Multiple choice; Required: Yes; Options: Use the Standard Rating Question) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 423.0 Td (option set.) Tj ET
+0.08 0.29 0.46 rg BT /F2 14 Tf 52.0 400.0 Td (Section 7: Comments and Summary) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 374.0 Td (Q23 - Most successful Android outcome) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 361.0 Td (Response type: Paragraph; Required: No) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 342.0 Td (Q24 - Most difficult Android step) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 329.0 Td (Response type: Paragraph; Required: No) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 310.0 Td (Q25 - Most important improvement to the student workflow) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 297.0 Td (Response type: Paragraph; Required: No) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 278.0 Td (Q26 - Observed calculation, record-loss, sync, privacy, or stability risks) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 265.0 Td (Response type: Paragraph; Required: No) Tj ET
+0.08 0.20 0.34 rg BT /F2 9.5 Tf 52.0 246.0 Td (Q27 - Additional comments) Tj ET
+0.12 0.16 0.20 rg BT /F1 9 Tf 52.0 233.0 Td (Response type: Paragraph; Required: No) Tj ET
+0.08 0.29 0.46 rg BT /F2 14 Tf 52.0 210.0 Td (Android Specialization Notes) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 186.0 Td (- Use one task scenario per response where practical. Student scenarios include creating a) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 174.0 Td (term and subjects, entering or revising grades, checking subject standing or GWA, using the) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 162.0 Td (target planner, managing deadlines or exams, running a Pomodoro/stopwatch session, and using) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 150.0 Td (guest or signed-in sync.) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 138.0 Td (- Android release notes identify `ACN.01.0.008` \(`18d7c2b`\) as the latest documented tag on) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 126.0 Td (2026-12-19. Record the actual installed tag/commit and device; the tag itself does not) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 114.0 Td (establish test evidence.) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 102.0 Td (- The Android implementation repository and installed build are not present in this specs) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 90.0 Td (repository. Device compatibility, observed results, privacy protections, accessibility, and) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 78.0 Td (quality-in-use outcomes cannot be verified from specifications alone. Use N/A for unobserved) Tj ET
+0.72 0.78 0.83 RG 0.7 w 52 42 m 543 42 l S
+0.30 0.36 0.42 rg BT /F1 8 Tf 52 28 Td (Akadi Android - Google Forms setup guide) Tj ET
+0.30 0.36 0.42 rg BT /F1 8 Tf 520 28 Td (3 / 4) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 806 >>
+stream
+0.10 0.20 0.32 rg
+BT /F2 8 Tf 52 817 Td (AKADI: STUDENT HUB | GOOGLE FORMS CREATION GUIDE) Tj ET
+0.72 0.78 0.83 RG 0.7 w 52 808 m 543 808 l S
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 786.0 Td (behavior and describe evidence gaps in Q26/Q27.) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 774.0 Td (- No product feature questions were removed or added; the original Q01-Q27 IDs, section) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 762.0 Td (order, response types, required settings, and rating options are preserved. Wording was) Tj ET
+0.12 0.16 0.20 rg BT /F1 8.5 Tf 52.0 750.0 Td (specialized for Android student tasks.) Tj ET
+0.72 0.78 0.83 RG 0.7 w 52 42 m 543 42 l S
+0.30 0.36 0.42 rg BT /F1 8 Tf 52 28 Td (Akadi Android - Google Forms setup guide) Tj ET
+0.30 0.36 0.42 rg BT /F1 8 Tf 520 28 Td (4 / 4) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 11 0 R >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000017 00000 n 
+0000000066 00000 n 
+0000000143 00000 n 
+0000000213 00000 n 
+0000000288 00000 n 
+0000005368 00000 n 
+0000005504 00000 n 
+0000010683 00000 n 
+0000010819 00000 n 
+0000016270 00000 n 
+0000016407 00000 n 
+0000017264 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+17402
+%%EOF
