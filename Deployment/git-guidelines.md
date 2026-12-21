@@ -530,11 +530,12 @@ Follow these rules whenever you create release tags for a repository:
 | `ACN.01.0.007` | 2026-W51 | 2026-12-19 | `f4fdbf0` |
 | `ACN.01.0.008` | 2026-W51 | 2026-12-19 | `18d7c2b` |
 | `ACN.01.0.009` | 2026-W51 | 2026-12-20 | `eee62f5` |
+| `ACN.01.0.010` | 2026-W52 | 2026-12-22 | `9f7a521` |
 
-Builds `005` to `009` are patch releases cut in the same week as `004`, so
-the Android build numbers run ahead of the weekly count.
+Builds `005` to `009` are patch releases cut in the same week as `004`,
+and `010` is a midweek fix for the Home button, so the Android build numbers run ahead of the weekly count.
 
-Next release: **`ACN.01.0.010`**.
+Next release: **`ACN.01.0.011`**.
 
 #### code-name-web — web front-end (WCN)
 
